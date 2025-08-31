@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+
+# Node.js / React
+node_modules/
+dist/
+
+# OS / Editor
+.DS_Store
+*.log
+
+# Binaries
+kubectl
+*.exe
+*.zip
+*.tar
+
